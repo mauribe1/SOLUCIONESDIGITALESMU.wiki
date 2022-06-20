@@ -1,5 +1,0 @@
-
-
-Al CD se lo cataloga como  el sucesor de la metodología Agil, el autor indica que es un método más eficaz para el desarrollo del software con el fin de lograr objetivos internos y externos para la empresa.  Es fácilmente adaptable a empresa pequeñas y grandes al ser poderoso y flexible para desarrollar los proyectos tecnológicos que cubrirán las necesidades cambiantes y dinámicas del mercado  
-
-REFERENCIA:  https://hbsp.harvard.edu/tu/c87f7b4d
